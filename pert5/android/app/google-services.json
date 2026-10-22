@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1029964920074",
+    "project_id": "campushub-f0229",
+    "storage_bucket": "campushub-f0229.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1029964920074:android:c17784d543ab3f84cc36f3",
+        "android_client_info": {
+          "package_name": "com.example.pert3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDJdgh7No8DgJ0PYVcxvyZj-uRqpLdyFIQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1029964920074:android:0268286a2b402187cc36f3",
+        "android_client_info": {
+          "package_name": "com.kel3.campushub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDJdgh7No8DgJ0PYVcxvyZj-uRqpLdyFIQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
